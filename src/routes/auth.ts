@@ -81,8 +81,6 @@ authRouter.post("/login", async (req: Request, res: Response) => {
       message: "Login successful",
       user: userWithoutPassword,
     });
-
-    res.send(user);
   } catch (err: any) {
     console.error("Login Error:", err);
     res.status(500).json({ error: "Server error: " + err.message });
